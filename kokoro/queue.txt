@@ -39,7 +39,7 @@ done 2026-11-27 22時 kokoro/posts/045_decoy
 done 2026-11-28 12時 kokoro/posts/046_dopamine
 done 2026-11-28 22時 kokoro/posts/047_frenemy
 done 2026-11-29 12時 kokoro/posts/048_cynic
-kokoro/posts/049_compare
+done 2026-11-29 22時 kokoro/posts/049_compare
 kokoro/posts/050_endowment
 kokoro/posts/051_bystander
 kokoro/posts/052_primacy
