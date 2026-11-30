@@ -41,7 +41,7 @@ done 2026-11-28 22時 kokoro/posts/047_frenemy
 done 2026-11-29 12時 kokoro/posts/048_cynic
 done 2026-11-29 22時 kokoro/posts/049_compare
 done 2026-11-30 12時 kokoro/posts/050_endowment
-kokoro/posts/057_metsu
+done 2026-11-30 22時 kokoro/posts/057_metsu
 kokoro/posts/058_dopagaki
 kokoro/posts/051_bystander
 kokoro/posts/052_primacy
