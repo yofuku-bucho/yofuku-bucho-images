@@ -43,7 +43,7 @@ done 2026-11-29 22時 kokoro/posts/049_compare
 done 2026-11-30 12時 kokoro/posts/050_endowment
 done 2026-11-30 22時 kokoro/posts/057_metsu
 done 2026-12-01 12時 kokoro/posts/058_dopagaki
-kokoro/posts/051_bystander
+done 2026-12-01 22時 kokoro/posts/051_bystander
 kokoro/posts/052_primacy
 kokoro/posts/059_holiday
 kokoro/posts/060_kidoku
