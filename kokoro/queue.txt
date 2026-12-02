@@ -51,3 +51,7 @@ kokoro/posts/053_pratfall
 kokoro/posts/054_chameleon
 kokoro/posts/055_phone
 kokoro/posts/056_planning
+kokoro/posts/061_gengoka
+kokoro/posts/062_kawaii
+kokoro/posts/063_oshi
+kokoro/posts/064_pygmalion
