@@ -1,0 +1,8 @@
+{
+ "sha256": "f1dfb63ffb3e0efdd96b25bcea0ed369752cbe38157b5c819c2a7cbc3e032be6",
+ "flicker_mean": 0.00013,
+ "flicker_frac": 0.108,
+ "worst_at_s": 11.0,
+ "ok": true,
+ "approved": true
+}
