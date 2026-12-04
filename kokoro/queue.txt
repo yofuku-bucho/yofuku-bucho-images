@@ -48,7 +48,7 @@ done 2026-12-02 12時 kokoro/posts/052_primacy
 done 2026-12-02 22時 kokoro/posts/059_holiday
 done 2026-12-03 12時 kokoro/posts/060_kidoku
 done 2026-12-03 22時 kokoro/posts/061_gengoka
-kokoro/posts/062_kawaii
+done 2026-12-04 12時 kokoro/posts/062_kawaii
 kokoro/posts/063_oshi
 kokoro/posts/064_pygmalion
 kokoro/posts/065_best2026
