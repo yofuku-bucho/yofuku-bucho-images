@@ -35,6 +35,9 @@ def wait_ready(cid, tries=30):
     sys.exit(f"container {cid} timed out")
 
 def publish_reel(d):
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import check_reel
+    check_reel.require_approved(d)
     caption = (d / "caption.txt").read_text(encoding="utf-8").strip()
     params = {"media_type": "REELS", "video_url": RAW + (d / "reel.mp4").as_posix(), "caption": caption, "share_to_feed": "true"}
     if (d / "reel_cover.jpg").exists():
