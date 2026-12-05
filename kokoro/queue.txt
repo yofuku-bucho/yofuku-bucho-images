@@ -50,7 +50,7 @@ done 2026-12-03 12時 kokoro/posts/060_kidoku
 done 2026-12-03 22時 kokoro/posts/061_gengoka
 done 2026-12-04 12時 kokoro/posts/062_kawaii
 done 2026-12-04 22時 kokoro/posts/063_oshi
-kokoro/posts/064_pygmalion
+done 2026-12-05 12時 kokoro/posts/064_pygmalion
 kokoro/posts/065_best2026
 kokoro/posts/053_pratfall
 kokoro/posts/054_chameleon
