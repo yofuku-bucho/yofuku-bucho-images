@@ -56,3 +56,7 @@ kokoro/posts/053_pratfall
 kokoro/posts/054_chameleon
 kokoro/posts/055_phone
 kokoro/posts/056_planning
+kokoro/posts/066_humblebrag
+kokoro/posts/067_gift
+kokoro/posts/068_bedtime
+kokoro/posts/069_freshstart
