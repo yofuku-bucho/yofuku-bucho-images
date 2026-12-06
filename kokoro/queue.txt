@@ -53,7 +53,7 @@ done 2026-12-04 22時 kokoro/posts/063_oshi
 done 2026-12-05 12時 kokoro/posts/064_pygmalion
 done 2026-12-05 22時 kokoro/posts/065_best2026
 done 2026-12-06 12時 kokoro/posts/053_pratfall
-kokoro/posts/054_chameleon
+done 2026-12-06 22時 kokoro/posts/054_chameleon
 kokoro/posts/055_phone
 kokoro/posts/056_planning
 kokoro/posts/066_humblebrag
