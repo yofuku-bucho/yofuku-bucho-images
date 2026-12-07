@@ -60,3 +60,7 @@ kokoro/posts/066_humblebrag
 kokoro/posts/067_gift
 kokoro/posts/068_bedtime
 kokoro/posts/069_freshstart
+kokoro/posts/070_gossip
+kokoro/posts/071_selftalk
+kokoro/posts/072_ask
+kokoro/posts/073_compliment
