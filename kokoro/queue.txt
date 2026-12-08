@@ -57,7 +57,7 @@ done 2026-12-06 22時 kokoro/posts/054_chameleon
 done 2026-12-07 12時 kokoro/posts/055_phone
 done 2026-12-07 22時 kokoro/posts/056_planning
 done 2026-12-08 12時 kokoro/posts/066_humblebrag
-kokoro/posts/067_gift
+done 2026-12-08 22時 kokoro/posts/067_gift
 kokoro/posts/068_bedtime
 kokoro/posts/069_freshstart
 kokoro/posts/070_gossip
