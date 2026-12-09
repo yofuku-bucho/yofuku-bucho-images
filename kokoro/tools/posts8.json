@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "074_liking",
+  "no": 74,
+  "t": 10,
+  "top": "",
+  "band": "会話のあと、つい<br>反省会してない？",
+  "law": "ライキング・ギャップ",
+  "en": "The Liking Gap",
+  "why_q": "なぜ、好かれてると思えない？",
+  "why_a": [
+   "自分の言い間違いや沈黙ばかり思い出す",
+   "相手は、会話そのものを楽しんでいる"
+  ],
+  "why_src": "Boothby ほか (2018)",
+  "format": "new"
+ },
+ {
+  "slug": "075_transparency",
+  "no": 75,
+  "t": 10,
+  "top": "",
+  "band": "緊張、つい<br>バレてると思ってない？",
+  "law": "透明性の錯覚",
+  "en": "Illusion of Transparency",
+  "why_q": "なぜ、バレてると思う？",
+  "why_a": [
+   "自分の緊張は、自分には大きく感じる",
+   "でも外からは、ほとんど見えていない"
+  ],
+  "why_src": "Gilovich ほか (1998)",
+  "format": "old"
+ },
+ {
+  "slug": "076_reachout",
+  "no": 76,
+  "t": 10,
+  "top": "",
+  "band": "久しぶりの連絡、<br>つい遠慮してない？",
+  "law": "連絡の過小評価",
+  "en": "Underestimating Reaching Out",
+  "why_q": "なぜ、思ったより喜ばれる？",
+  "why_a": [
+   "送る側は「何を書くか」ばかり気にする",
+   "受け取る側は「思い出してくれた」ことがうれしい"
+  ],
+  "why_src": "Liu ほか (2023)",
+  "format": "new"
+ },
+ {
+  "slug": "077_beautifulmess",
+  "no": 77,
+  "t": 10,
+  "top": "",
+  "band": "弱いところ、<br>つい隠してない？",
+  "law": "ビューティフル・メス効果",
+  "en": "The Beautiful Mess Effect",
+  "why_q": "なぜ、自分だけ悪く見える？",
+  "why_a": [
+   "自分は「恥ずかしさ」を内側から感じる",
+   "まわりは「行動」だけを外から見る"
+  ],
+  "why_src": "Bruk ほか (2018)",
+  "format": "old"
+ }
+]

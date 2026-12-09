@@ -64,3 +64,7 @@ kokoro/posts/069_freshstart
 kokoro/posts/072_ask
 kokoro/posts/071_selftalk
 kokoro/posts/073_compliment
+kokoro/posts/074_liking
+kokoro/posts/076_reachout
+kokoro/posts/075_transparency
+kokoro/posts/077_beautifulmess
