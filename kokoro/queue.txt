@@ -60,7 +60,7 @@ done 2026-12-08 12時 kokoro/posts/066_humblebrag
 done 2026-12-08 22時 kokoro/posts/067_gift
 done 2026-12-09 12時 kokoro/posts/070_gossip
 done 2026-12-09 22時 kokoro/posts/068_bedtime
-kokoro/posts/069_freshstart
+done 2026-12-10 12時 kokoro/posts/069_freshstart
 kokoro/posts/072_ask
 kokoro/posts/071_selftalk
 kokoro/posts/073_compliment
