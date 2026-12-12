@@ -68,3 +68,7 @@ kokoro/posts/074_liking
 kokoro/posts/076_reachout
 kokoro/posts/075_transparency
 kokoro/posts/077_beautifulmess
+kokoro/posts/078_uncertain
+kokoro/posts/079_franklin
+kokoro/posts/081_cheerleader
+kokoro/posts/080_decline

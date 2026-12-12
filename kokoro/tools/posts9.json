@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "078_uncertain",
+  "no": 78,
+  "t": 10,
+  "top": "",
+  "band": "脈ありか分からない人、<br>つい気になってない？",
+  "law": "不確かさの魅力",
+  "en": "The Allure of Uncertainty",
+  "why_q": "なぜ、分からない人が気になる？",
+  "why_a": [
+   "「好きかな？」と何度も考えてしまう",
+   "考えた時間の分だけ、気持ちが大きくなる"
+  ],
+  "why_src": "Whitchurch ほか (2011)",
+  "format": "new"
+ },
+ {
+  "slug": "079_franklin",
+  "no": 79,
+  "t": 10,
+  "top": "",
+  "band": "頼られると、<br>つい好きになってない？",
+  "law": "ベンジャミン・フランクリン効果",
+  "en": "The Ben Franklin Effect",
+  "why_q": "なぜ、助けた人を好きになる？",
+  "why_a": [
+   "「なぜ助けたんだろう」と心がつじつまを合わせる",
+   "「好きだから助けた」と思いこむ"
+  ],
+  "why_src": "Jecker & Landy (1969)",
+  "format": "old"
+ },
+ {
+  "slug": "080_decline",
+  "no": 80,
+  "t": 10,
+  "top": "",
+  "band": "年末の誘い、<br>つい断れなくない？",
+  "law": "断ることの過大評価",
+  "en": "Overestimating the Cost of No",
+  "why_q": "なぜ、断るのがこわい？",
+  "why_a": [
+   "断る側は「断った」ことばかり考える",
+   "誘った側は、あなたの事情をちゃんと想像している"
+  ],
+  "why_src": "Givi & Kirk (2024)",
+  "format": "new"
+ },
+ {
+  "slug": "081_cheerleader",
+  "no": 81,
+  "t": 10,
+  "top": "",
+  "band": "集合写真だと、<br>つい盛れてない？",
+  "law": "チアリーダー効果",
+  "en": "The Cheerleader Effect",
+  "why_q": "なぜ、集合写真だと盛れる？",
+  "why_a": [
+   "脳は、グループの顔をまとめて「平均」で見る",
+   "平均の顔は、整って見えやすい"
+  ],
+  "why_src": "Walker & Vul (2014)",
+  "format": "old"
+ }
+]
