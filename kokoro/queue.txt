@@ -72,3 +72,7 @@ kokoro/posts/078_uncertain
 kokoro/posts/079_franklin
 kokoro/posts/081_cheerleader
 kokoro/posts/080_decline
+kokoro/posts/082_question
+kokoro/posts/083_silence
+kokoro/posts/085_deeptalk
+kokoro/posts/084_endtalk
