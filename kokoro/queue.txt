@@ -66,7 +66,7 @@ done 2026-12-11 22時 kokoro/posts/071_selftalk
 done 2026-12-12 12時 kokoro/posts/073_compliment
 done 2026-12-12 22時 kokoro/posts/074_liking
 done 2026-12-13 22時 kokoro/posts/076_reachout
-kokoro/posts/075_transparency
+done 2026-12-14 12時 kokoro/posts/075_transparency
 kokoro/posts/077_beautifulmess
 kokoro/posts/078_uncertain
 kokoro/posts/079_franklin
