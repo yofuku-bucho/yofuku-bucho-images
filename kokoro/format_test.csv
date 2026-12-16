@@ -19,3 +19,7 @@ slug,format,note
 083_silence,old,会話のクセ型・最後に2択カード
 084_endtalk,new,会話のクセ型・最後に2択カード
 085_deeptalk,old,会話のクセ型・最後に2択カード
+086_cocktail,new,人づきあい型・2択カード
+087_happy,old,人づきあい型・2択カード
+088_apology,new,人づきあい型・2択カード
+089_transfer,old,人づきあい型・2択カード

@@ -76,3 +76,7 @@ kokoro/posts/082_question
 kokoro/posts/083_silence
 kokoro/posts/085_deeptalk
 kokoro/posts/084_endtalk
+kokoro/posts/086_cocktail
+kokoro/posts/087_happy
+kokoro/posts/089_transfer
+kokoro/posts/088_apology
