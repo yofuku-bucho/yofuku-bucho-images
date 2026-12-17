@@ -73,7 +73,7 @@ done 2026-12-15 22時 kokoro/posts/079_franklin
 done 2026-12-16 12時 kokoro/posts/081_cheerleader
 done 2026-12-16 22時 kokoro/posts/080_decline
 done 2026-12-17 12時 kokoro/posts/082_question
-kokoro/posts/083_silence
+done 2026-12-17 22時 kokoro/posts/083_silence
 kokoro/posts/085_deeptalk
 kokoro/posts/084_endtalk
 kokoro/posts/086_cocktail
