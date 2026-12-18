@@ -17,9 +17,13 @@ slug,format,note
 081_cheerleader,old,
 082_question,new,会話のクセ型・最後に2択カード
 083_silence,old,会話のクセ型・最後に2択カード
-084_endtalk,new,会話のクセ型・最後に2択カード
+084_endtalk,old,会話のクセ型・最後に2択カード
 085_deeptalk,old,会話のクセ型・最後に2択カード
-086_cocktail,new,人づきあい型・2択カード
+086_cocktail,old,人づきあい型・2択カード
 087_happy,old,人づきあい型・2択カード
-088_apology,new,人づきあい型・2択カード
+088_apology,old,人づきあい型・2択カード
 089_transfer,old,人づきあい型・2択カード
+090_gaze,old,最後にフォロー呼びかけ
+091_nextinline,old,最後に2択
+092_sns,old,最後にフォロー呼びかけ
+093_proximity,old,最後に2択

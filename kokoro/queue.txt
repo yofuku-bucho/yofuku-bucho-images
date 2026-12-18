@@ -80,3 +80,7 @@ kokoro/posts/086_cocktail
 kokoro/posts/087_happy
 kokoro/posts/089_transfer
 kokoro/posts/088_apology
+kokoro/posts/090_gaze
+kokoro/posts/091_nextinline
+kokoro/posts/092_sns
+kokoro/posts/093_proximity
