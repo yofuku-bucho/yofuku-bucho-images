@@ -76,7 +76,7 @@ done 2026-12-17 12時 kokoro/posts/082_question
 done 2026-12-17 22時 kokoro/posts/083_silence
 done 2026-12-18 12時 kokoro/posts/085_deeptalk
 done 2026-12-18 22時 kokoro/posts/084_endtalk
-kokoro/posts/086_cocktail
+done 2026-12-19 12時 kokoro/posts/086_cocktail
 kokoro/posts/087_happy
 kokoro/posts/089_transfer
 kokoro/posts/088_apology
