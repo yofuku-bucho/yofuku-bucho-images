@@ -79,7 +79,7 @@ done 2026-12-18 22時 kokoro/posts/084_endtalk
 done 2026-12-19 12時 kokoro/posts/086_cocktail
 done 2026-12-19 22時 kokoro/posts/087_happy
 done 2026-12-20 12時 kokoro/posts/089_transfer
-kokoro/posts/088_apology
+done 2026-12-20 22時 kokoro/posts/088_apology
 kokoro/posts/090_gaze
 kokoro/posts/091_nextinline
 kokoro/posts/092_sns
