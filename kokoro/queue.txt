@@ -84,3 +84,7 @@ kokoro/posts/090_gaze
 kokoro/posts/091_nextinline
 kokoro/posts/092_sns
 kokoro/posts/093_proximity
+kokoro/posts/094_attribution
+kokoro/posts/095_consensus
+kokoro/posts/096_36q
+kokoro/posts/097_signal

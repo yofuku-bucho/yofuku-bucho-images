@@ -27,3 +27,7 @@ slug,format,note
 091_nextinline,old,最後に2択
 092_sns,old,最後にフォロー呼びかけ
 093_proximity,old,最後に2択
+094_attribution,old,最後にフォロー呼びかけ
+095_consensus,old,最後に2択
+096_36q,old,最後にフォロー呼びかけ
+097_signal,old,最後に2択
