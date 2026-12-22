@@ -31,3 +31,7 @@ slug,format,note
 095_consensus,old,最後に2択
 096_36q,old,最後にフォロー呼びかけ
 097_signal,old,最後に2択
+098_gratitude,old,最後にフォロー呼びかけ
+099_egocentric,old,最後にフォロー呼びかけ
+100_confirmation,old,最後にフォロー呼びかけ
+101_bonus,old,最後にフォロー呼びかけ（時事：ボーナス）

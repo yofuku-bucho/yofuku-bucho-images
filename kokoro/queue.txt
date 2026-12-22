@@ -88,3 +88,7 @@ kokoro/posts/094_attribution
 kokoro/posts/095_consensus
 kokoro/posts/096_36q
 kokoro/posts/097_signal
+kokoro/posts/098_gratitude
+kokoro/posts/099_egocentric
+kokoro/posts/100_confirmation
+kokoro/posts/101_bonus
