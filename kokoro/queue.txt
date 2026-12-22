@@ -83,7 +83,7 @@ done 2026-12-20 22時 kokoro/posts/088_apology
 done 2026-12-21 12時 kokoro/posts/090_gaze
 done 2026-12-21 22時 kokoro/posts/091_nextinline
 done 2026-12-22 12時 kokoro/posts/092_sns
-kokoro/posts/093_proximity
+done 2026-12-22 22時 kokoro/posts/093_proximity
 kokoro/posts/094_attribution
 kokoro/posts/095_consensus
 kokoro/posts/096_36q
