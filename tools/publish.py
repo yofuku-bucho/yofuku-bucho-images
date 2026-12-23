@@ -13,11 +13,15 @@ RAW = "https://raw.githubusercontent.com/yofuku-bucho/yofuku-bucho-images/" + os
 TOKEN = os.environ["IG_ACCESS_TOKEN"]
 USER = os.environ["IG_USER_ID"]
 
+HEADER_AUTH = os.path.exists("/mnt/project-files/instagram/.use_header_auth")  # 認証情報をプロキシのネットワークシークレットで差し込むとき
+
 def call(path, params, method="POST"):
-    params = dict(params, access_token=TOKEN)
+    params = dict(params) if HEADER_AUTH else dict(params, access_token=TOKEN)
     data = urllib.parse.urlencode(params).encode()
     url = f"{API}/{path}"
     req = urllib.request.Request(url, data=data) if method == "POST" else urllib.request.Request(url + "?" + data.decode())
+    if HEADER_AUTH:
+        req.add_header("Authorization", "Bearer IGAA" + "x" * 40)  # ダミー。本物はプロキシが入れ替える
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
