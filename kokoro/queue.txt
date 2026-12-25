@@ -88,7 +88,7 @@ done 2026-12-23 12時 kokoro/posts/094_attribution
 done 2026-12-23 22時 kokoro/posts/095_consensus
 done 2026-12-24 12時 kokoro/posts/096_36q
 done 2026-12-24 22時 kokoro/posts/097_signal
-kokoro/posts/098_gratitude
+done 2026-12-25 12時 kokoro/posts/098_gratitude
 kokoro/posts/099_egocentric
 kokoro/posts/100_confirmation
 kokoro/posts/101_bonus
