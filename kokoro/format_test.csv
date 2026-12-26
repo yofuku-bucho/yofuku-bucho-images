@@ -35,3 +35,7 @@ slug,format,note
 099_egocentric,old,最後にフォロー呼びかけ
 100_confirmation,old,最後にフォロー呼びかけ
 101_bonus,old,最後にフォロー呼びかけ（時事：ボーナス）
+102_gaze2,old,最後にフォロー呼びかけ・好意型
+103_laugh,old,最後にフォロー呼びかけ・好意型
+104_advice,old,最後にフォロー呼びかけ・好意型
+105_negativity,old,最後にフォロー呼びかけ（時事：年末の振り返り）
