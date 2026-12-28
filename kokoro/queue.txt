@@ -94,5 +94,5 @@ done 2026-12-26 12時 kokoro/posts/100_confirmation
 done 2026-12-26 22時 kokoro/posts/101_bonus
 done 2026-12-27 12時 kokoro/posts/102_gaze2
 done 2026-12-27 22時 kokoro/posts/103_laugh
-kokoro/posts/104_advice
+done 2026-12-28 12時 kokoro/posts/104_advice
 kokoro/posts/105_negativity
