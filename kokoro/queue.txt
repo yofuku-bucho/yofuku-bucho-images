@@ -97,6 +97,6 @@ done 2026-12-27 22時 kokoro/posts/103_laugh
 done 2026-12-28 12時 kokoro/posts/104_advice
 done 2026-12-28 22時 kokoro/posts/105_negativity
 done 2026-12-29 12時 kokoro/posts/107_gainloss2
-kokoro/posts/108_reciprocal
+done 2026-12-29 22時 kokoro/posts/108_reciprocal
 kokoro/posts/106_optimism
 kokoro/posts/109_smile
