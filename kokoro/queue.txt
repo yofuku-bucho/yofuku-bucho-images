@@ -102,5 +102,5 @@ done 2026-12-30 12時 kokoro/posts/106_optimism
 done 2026-12-30 22時 kokoro/posts/109_smile
 done 2026-12-31 12時 kokoro/posts/110_bridge2
 done 2026-12-31 22時 kokoro/posts/111_exposure2
-kokoro/posts/112_similar2
+done 2027-01-01 12時 kokoro/posts/112_similar2
 kokoro/posts/113_dark
