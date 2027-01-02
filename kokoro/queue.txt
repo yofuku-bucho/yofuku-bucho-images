@@ -104,7 +104,7 @@ done 2026-12-31 12時 kokoro/posts/110_bridge2
 done 2026-12-31 22時 kokoro/posts/111_exposure2
 done 2027-01-01 12時 kokoro/posts/112_similar2
 done 2027-01-01 22時 kokoro/posts/113_dark
-kokoro/posts/114_askq
+done 2027-01-02 12時 kokoro/posts/114_askq
 kokoro/posts/115_flattery
 kokoro/posts/116_pratfall2
 kokoro/posts/117_copying
